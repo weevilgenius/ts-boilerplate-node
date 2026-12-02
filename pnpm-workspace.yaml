@@ -1,8 +1,6 @@
 permissions:
   unused: warn
-  rules:
-    esbuild:
-      build: true
+  rules: {}
 autoDedupe: true
 saveTypes: true
 lockfile:
