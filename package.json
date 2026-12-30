@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@stylistic/eslint-plugin": "^6.1.1",
+    "@stylistic/eslint-plugin": "^6.1.2",
     "@tsconfig/recommended": "^1.0.14",
     "@types/node": "^26.6.12",
     "@typescript/native-7": "npm:typescript@^7.1.2",
@@ -33,7 +33,7 @@
     "globals": "^17.15.1",
     "jiti": "^2.7.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.78.0",
+    "typescript-eslint": "^8.79.0",
     "vitest": "^5.1.2"
   }
 }
